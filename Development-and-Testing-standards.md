@@ -4,31 +4,18 @@ The following is required to compile the program. The script will produce a
 ```
 source env_setup.sh
 ```
-
-## Project Structure 
 .
-├── build
-│   └── config.mk
-├── env_setup.sh
-├── Makefile
-├── README.md
-└── src
-    ├── Graph
-    │   ├── Graph.cpp
-    │   └── Graph.h
-    ├── Graphics
-    ├── main.cpp
-    ├── Test
-    │   └── GTest
-    ├── Tree
-    │   ├── BST.cpp
-    │   ├── BST.h
-    │   ├── Node.h
-    │   └── Tree.h
-    └── Util
-        ├── Utilities.cpp
-        └── Utilities.h
-
++-- build
+|   +-- config.mk
++-- env_setup.sh 
++-- Makefile
++-- src
+|   +-- Graph
+|   +-- Util
+|   +-- Graphics
+|   +-- Tree
+|   +-- Util
+## Project Structure 
 All tests and source code are compiled under src, all object files and dependency files are moved to a separated folder during submission. 
 -----------
 ## Testing 
