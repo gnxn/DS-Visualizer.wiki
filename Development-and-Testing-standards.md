@@ -1,24 +1,26 @@
 # Development process
---------
 The following is required to compile the program. The script will produce a 
-```
+```bash
 source env_setup.sh
-
-.
-+-- build
-|   +-- config.mk
-+-- env_setup.sh 
-+-- Makefile
-+-- src
-|   +-- Graph
-|   +-- Util
-|   +-- Graphics
-|   +-- Tree
-|   +-- Util
-
 ```
 ## Project Structure 
 All tests and source code are compiled under src, all object files and dependency files are moved to a separated folder during submission. 
+```bash
+.
+├── build
+│   └── config.mk
+├── env_setup.sh
+├── Makefile
+├── README.md
+└── src
+    ├── Graph
+    ├── Graphics
+    ├── main.cpp
+    ├── Test
+    │   └── GTest
+    ├── Tree
+    └── Util
+```
 -----------
 ## Testing 
 ### GTest
