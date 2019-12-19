@@ -3,7 +3,7 @@
 The following is required to compile the program. The script will produce a 
 ```
 source env_setup.sh
-```
+
 .
 +-- build
 |   +-- config.mk
@@ -15,6 +15,8 @@ source env_setup.sh
 |   +-- Graphics
 |   +-- Tree
 |   +-- Util
+
+```
 ## Project Structure 
 All tests and source code are compiled under src, all object files and dependency files are moved to a separated folder during submission. 
 -----------
