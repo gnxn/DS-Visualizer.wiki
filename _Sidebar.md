@@ -1,5 +1,5 @@
 * Home
 * Development 
-** Development and Testing standards
-** Code Style Guide
+* * Development and Testing standards
+* * Code Style Guide
 
