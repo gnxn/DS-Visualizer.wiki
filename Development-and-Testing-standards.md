@@ -40,8 +40,10 @@ Every pull requested is guarded from force merge and merging without peer consen
 ** These branches are meant for developers to designed automated/manual test cases to ensure the added source code indeed does what it does. 
 
 ## Submission Message 
-### Template (In case of a 
+### Template 
 1. Brief introduction of what this PR is trying to accomplish 
 2. Detailed explanation of the implemented feature/fix 
 3. Detailed list of testing that is done to the implementation to ensure the working state
 
+## PR status check 
+* Notice that all pull requests cannot be merged without at least one peer review and pass all checks. Now it will only ensure it does not break the build. However, developers are demanded to provide further explanation to their testing method as to how well the implemented features work. 
